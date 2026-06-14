@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">futAR</string>
+    <string name="calibrate">Calibrar</string>
+    <string name="stats">Estatísticas</string>
+    <string name="history">Histórico</string>
+    <string name="tap_corners">Toque nos 4 cantos do gol (↖ ↗ ↘ ↙)</string>
+    <string name="confirm">Confirmar</string>
+    <string name="reset">Resetar</string>
+    <string name="back">Voltar</string>
+    <string name="goals">Gols</string>
+    <string name="shots">Chutes</string>
+    <string name="conversion">Conversão</string>
+    <string name="top_speed">Velocidade máx.</string>
+    <string name="no_shots_yet">Nenhum chute registrado ainda.</string>
+</resources>
